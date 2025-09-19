@@ -1,0 +1,30 @@
+# Market settings
+market_hours:
+  start: "09:30"
+  end: "16:00"
+  timezone: "US/Eastern"
+
+# Watchlist
+watchlist:
+  - "AAPL"
+  - "TSLA"
+  - "BTC-USD"
+
+# Alert settings
+alert_thresholds:
+  price_change:
+    daily: 5.0       # Percent change in 1 day
+    weekly: 5.0      # Percent change in 1 week
+  volume_spike: 2.0  # Multiplier for volume spike detection
+
+# Prediction settings
+prediction:
+  model: "prophet"  # or "lstm"
+  days: 7           # Number of days to predict
+
+# Enabled features
+features:
+  crypto: true
+  sentiment_analysis: true
+  email_alerts: false
+  sms_alerts: false
